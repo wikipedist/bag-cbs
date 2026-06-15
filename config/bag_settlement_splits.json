@@ -1,0 +1,114 @@
+{
+    "woonplaatsen": [
+        {
+            "name": "Ansen",
+            "primary": "3161",
+            "aliases": ["3104"]
+        },
+        {
+            "name": "Beek/Loerbeek",
+            "primary": "2203",
+            "aliases": ["2209"]
+        },
+        {
+            "name": "Buurmalsen",
+            "primary": "3373",
+            "aliases": ["3532"]
+        },
+        {
+            "name": "Hoenderloo",
+            "primary": "2257",
+            "aliases": ["2772"]
+        },
+        {
+            "name": "Hoogersmilde",
+            "primary": "3014",
+            "aliases": ["3115"]
+        },
+        {
+            "name": "Kapel Avezaath",
+            "primary": "2560",
+            "aliases": ["3377"]
+        },
+        {
+            "name": "Klarenbeek",
+            "primary": "2248",
+            "aliases": ["2606"]
+        },
+        {
+            "name": "Kloosterhaar",
+            "primary": "1555",
+            "aliases": ["3323"]
+        },
+        {
+            "name": "Koedijk",
+            "primary": "2349",
+            "aliases": ["1120"]
+        },
+        {
+            "name": "Loo",
+            "primary": "2098",
+            "aliases": ["3135"]
+        },
+        {
+            "name": "Nieuwlande",
+            "primary": "1816",
+            "aliases": ["2158"]
+        },
+        {
+            "name": "Oudkarspel",
+            "primary": "1119",
+            "aliases": ["3290"]
+        },
+        {
+            "name": "Pesse",
+            "primary": "1818",
+            "aliases": ["3118"]
+        },
+        {
+            "name": "Ruinen",
+            "primary": "3169",
+            "aliases": ["3119"]
+        },
+        {
+            "name": "Sibculo",
+            "primary": "1563",
+            "aliases": ["3324"]
+        },
+        {
+            "name": "Spaarndam",
+            "primary": "2908",
+            "aliases": ["3534"]
+        },
+        {
+            "name": "Spier",
+            "primary": "3022",
+            "aliases": ["3120"]
+        },
+        {
+            "name": "Stuifzand",
+            "primary": "1819",
+            "aliases": ["3023"]
+        },
+        {
+            "name": "Tiendeveen",
+            "primary": "1820",
+            "aliases": ["3024"]
+        },
+        {
+            "name": "Ursum",
+            "primary": "1191",
+            "aliases": ["1891"]
+        },
+        {
+            "name": "Vinkel",
+            "primary": "3612",
+            "aliases": ["3063"]
+        },
+        {
+            "name": "Zennewijnen",
+            "primary": "2558",
+            "aliases": ["3369"]
+        }
+    ]
+}

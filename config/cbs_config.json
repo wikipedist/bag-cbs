@@ -1,0 +1,87 @@
+{
+    "postcode_datasets": {
+        "2015": {
+            "pc4": { "file": "CBS-PC4-2015-v2.zip", "query": "INWONER" },
+            "pc5": { "file": "CBS-PC5-2015-v2.zip", "query": "INWONER" },
+            "pc6": { "file": "CBS-PC6-2015-v2.zip", "query": "INWONER" }
+        },
+        "2016": {
+            "pc4": { "file": "CBS-PC4-2016-v2.zip", "query": "INWONER" },
+            "pc5": { "file": "CBS-PC5-2016-v2.zip", "query": "INWONER" },
+            "pc6": { "file": "CBS-PC6-2016-v2.zip", "query": "INWONER" }
+        },
+        "2017": {
+            "pc4": { "file": "CBS-PC4-2017-v3.zip", "query": "INWONER" },
+            "pc5": { "file": "CBS-PC5-2017-v3.zip", "query": "INWONER" },
+            "pc6": { "file": "CBS-PC6-2017-v3.zip", "query": "INWONER" }
+        },
+        "2018": {
+            "pc4": { "file": "CBS-PC4-2018-v3.zip", "query": "INWONER" },
+            "pc5": { "file": "CBS-PC5-2018-v3.zip", "query": "INWONER" },
+            "pc6": { "file": "CBS-PC6-2018-v3.zip", "query": "INWONER" }
+        },
+        "2019": {
+            "pc4": { "file": "cbs_pc4_2019_vol.gpkg", "query": "SELECT postcode4, aantal_inwoners FROM cbs_pc4_2019" },
+            "pc5": { "file": "cbs_pc5_2019_vol.gpkg", "query": "SELECT postcode5, aantal_inwoners FROM cbs_pc5_2019" },
+            "pc6": { "file": "cbs_pc6_2019_vol.gpkg", "query": "SELECT postcode, aantal_inwoners FROM cbs_pc6_2019" }
+        },
+        "2020": {
+            "pc4": { "file": "cbs_pc4_2020_vol.gpkg", "query": "SELECT postcode4, aantal_inwoners FROM cbs_pc4_2020" },
+            "pc5": { "file": "cbs_pc5_2020_vol.gpkg", "query": "SELECT postcode5, aantal_inwoners FROM cbs_pc5_2020" },
+            "pc6": { "file": "cbs_pc6_2020_vol.gpkg", "query": "SELECT postcode, aantal_inwoners FROM cbs_pc6_2020" }
+        },
+        "2021": {
+            "pc4": { "file": "cbs_pc4_2021_vol.gpkg", "query": "SELECT postcode, aantal_inwoners FROM cbs_pc4_2021" },
+            "pc5": { "file": "cbs_pc5_2021_vol.gpkg", "query": "SELECT postcode, aantal_inwoners FROM cbs_pc5_2021" },
+            "pc6": { "file": "cbs_pc6_2021_vol.gpkg", "query": "SELECT postcode6, aantal_inwoners FROM cbs_pc6_2021" }
+        },
+        "2022": {
+            "pc4": { "file": "cbs_pc4_2022_vol.gpkg", "query": "SELECT postcode, aantal_inwoners FROM cbs_pc4_2022" },
+            "pc5": { "file": "cbs_pc5_2022_vol.gpkg", "query": "SELECT postcode, aantal_inwoners FROM cbs_pc5_2022" },
+            "pc6": { "file": "cbs_pc6_2022_vol.gpkg", "query": "SELECT postcode6, aantal_inwoners FROM cbs_pc6_2022" }
+        },
+        "2023": {
+            "pc4": { "file": "cbs_pc4_2023_v2.gpkg", "query": "SELECT postcode, aantal_inwoners FROM cbs_pc4_2023" },
+            "pc5": { "file": "cbs_pc5_2023_v2.gpkg", "query": "SELECT postcode, aantal_inwoners FROM cbs_pc5_2023" },
+            "pc6": { "file": "cbs_pc6_2023_v2.gpkg", "query": "SELECT postcode6, aantal_inwoners FROM cbs_pc6_2023" }
+        },
+        "2024": {
+            "pc4": { "file": "cbs_pc4_2024_v1.gpkg", "query": "SELECT postcode, aantal_inwoners FROM cbs_pc4_2024" },
+            "pc5": { "file": "cbs_pc5_2024_v1.gpkg", "query": "SELECT postcode, aantal_inwoners FROM cbs_pc5_2024" },
+            "pc6": { "file": "cbs_pc6_2024_v1.gpkg", "query": "SELECT postcode6, aantal_inwoners FROM cbs_pc6_2024" }
+        }
+    },
+    "area_stats_files": {
+        "2008": "kwb-2008-versie-2011-11-23.xls",
+        "2009": "kwb-2009-versie-2014-06-01.xls",
+        "2010": "kwb-2010-versie-2013-12.xls",
+        "2011": "kwb-2011.xls",
+        "2012": "kwb-2012.xls",
+        "2013": "kwb-2013.xls",
+        "2014": "kerncijfers-wijken-en-buurten-2014.xls",
+        "2015": "kwb-2015.xls",
+        "2016": "kwb-2016.xls",
+        "2017": "kwb-2017.xls",
+        "2018": "kwb-2018.xls",
+        "2019": "kwb-2019.xls",
+        "2020": "kwb-2020.xlsx",
+        "2021": "kwb-2021.xlsx",
+        "2022": "kwb-2022.xlsx",
+        "2023": "kwb2023.xlsx",
+        "2024": "kwb-2024.xlsx",
+        "2025": "kwb-2025.xlsx"
+    },
+    "address_files": {
+        "2015": { "file": "2015-cbs-pc6huisnummer-buurt-csv.zip", "zip_member": "2015-cbs-pc6huisnummer-buurt.csv", "delimiter": ";", "cbs_code_col": 6 },
+        "2016": { "file": "2016-cbs-pc6huisnr20160801_buurt.zip", "zip_member": "pc6hnr20160801_gwb.csv", "delimiter": ";" },
+        "2017": { "file": "2017-cbs-pc6huisnr20170801_buurt.zip", "zip_member": "pc6hnr20170801_gwb.csv", "delimiter": ";" },
+        "2018": { "file": "pc6hnr20180801_gwb-vs2.csv", "delimiter": ";" },
+        "2019": { "file": "pc6hnr20190801_gwb.csv", "delimiter": ";" },
+        "2020": { "file": "pc6hnr20200801_gwb.csv", "delimiter": ";" },
+        "2021": { "file": "pc6hnr20210801_gwb.csv", "delimiter": ";" },
+        "2022": { "file": "pc6hnr20220801_gwb.csv", "delimiter": ";" },
+        "2023": { "file": "pc6hnr20230801_gwb.csv", "delimiter": ";" },
+        "2024": { "file": "pc6hnr20240801_gwb.csv", "delimiter": "," },
+        "2025": { "file": "pc6hnr20250801_gwb.csv", "delimiter": ";" }
+    }
+}

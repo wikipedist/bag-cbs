@@ -1,0 +1,15 @@
+year,settlement_id,exclude_source,reason
+2017,3256,postcode,PC6 codes consolidated to single PC4 5352; settlement unmapped in postcode-residents
+2017,3257,postcode,PC6 codes consolidated to single PC4 5358; settlement unmapped in postcode-residents
+2017,3259,postcode,PC6 codes consolidated to single PC4 5353; settlement unmapped in postcode-residents
+2017,3260,postcode,PC6 codes consolidated to single PC4 5354; settlement unmapped in postcode-residents
+2017,3261,postcode,PC6 codes consolidated to single PC4 5355; settlement unmapped in postcode-residents
+2017,3262,postcode,PC6 codes consolidated to single PC4 5356; settlement unmapped in postcode-residents
+2017,3263,postcode,PC6 codes consolidated to single PC4 5357; settlement unmapped in postcode-residents
+2017,3264,postcode,PC6 codes consolidated to single PC4 5359; settlement unmapped in postcode-residents
+2018,3514,postcode,PC6 codes consolidated to single PC4 5157; settlement unmapped in postcode-residents
+2018,3515,postcode,PC6 codes consolidated to single PC4 5257; settlement unmapped in postcode-residents
+2018,3516,postcode,PC6 codes consolidated to single PC4 5158; settlement unmapped in postcode-residents
+2018,3517,postcode,PC6 codes consolidated to single PC4 5255; settlement unmapped in postcode-residents
+2018,3518,postcode,PC4 5256 inflated in CBS-PC4-2018-v3 (~5470 vs expected ~1325)
+2018,3519,postcode,PC6 codes consolidated to single PC4 5156; settlement unmapped in postcode-residents

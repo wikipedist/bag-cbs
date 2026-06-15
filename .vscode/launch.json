@@ -1,0 +1,85 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Go BAGTool",
+            "type": "go",
+            "request": "launch",
+            "mode": "auto",
+            "program": "${workspaceFolder}/cmd/bag_tool",
+            "args": ["${input:bagYears}"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Go BAGTool (unattended)",
+            "type": "go",
+            "request": "launch",
+            "mode": "auto",
+            "program": "${workspaceFolder}/cmd/bag_tool",
+            "args": ["${input:bagYears}"],
+            "cwd": "${workspaceFolder}",
+            "console": "internalConsole"
+        },
+        {
+            "name": "Go CBSTool",
+            "type": "go",
+            "request": "launch",
+            "mode": "auto",
+            "program": "${workspaceFolder}/cmd/cbs_tool",
+            "args": ["${input:cbsYears}"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Go CBSTool (unattended)",
+            "type": "go",
+            "request": "launch",
+            "mode": "auto",
+            "program": "${workspaceFolder}/cmd/cbs_tool",
+            "args": ["${input:cbsYears}"],
+            "cwd": "${workspaceFolder}",
+            "console": "internalConsole"
+        },
+        {
+            "name": "Go AnalyseOutputs",
+            "type": "go",
+            "request": "launch",
+            "mode": "auto",
+            "program": "${workspaceFolder}/cmd/analyze_outputs",
+            "args": ["${input:analyseYears}"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Go AnalyseOutputs (unattended)",
+            "type": "go",
+            "request": "launch",
+            "mode": "auto",
+            "program": "${workspaceFolder}/cmd/analyze_outputs",
+            "args": ["${input:analyseYears}"],
+            "cwd": "${workspaceFolder}",
+            "console": "internalConsole"
+        }
+    ],
+    "inputs": [
+        {
+            "id": "bagYears",
+            "type": "promptString",
+            "description": "Year or range to process (e.g. 2024 or 2019-2024)",
+            "default": "2024"
+        },
+        {
+            "id": "cbsYears",
+            "type": "promptString",
+            "description": "Year or range to process (e.g. 2024 or 2019-2024), leave empty for all configured years",
+            "default": ""
+        },
+        {
+            "id": "analyseYears",
+            "type": "promptString",
+            "description": "Year or range to analyse (e.g. 2024 or 2015-2024), leave empty for all output years",
+            "default": "2015-2024"
+        }
+    ]
+}
