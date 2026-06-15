@@ -1,0 +1,55 @@
+BAG–CBS Settlement Population — Data Credits and Sources
+========================================================
+
+This dataset gives annual resident population figures per Dutch settlement
+(woonplaats), 2015–2025. It is a derived product: it combines two Dutch
+government open-data sources. Credit is due to both.
+
+
+Source 1 — BAG (Basisregistratie Adressen en Gebouwen)
+------------------------------------------------------
+The authoritative Dutch address and building registry.
+
+  Provider:  Kadaster (Het Kadaster / Dienst voor het kadaster en de
+             openbare registers)
+  Product:   BAG 2.0 Extract (Landelijke download)
+  Used for:  Linking every address to its settlement (woonplaats) and
+             counting addresses per postcode and per CBS area.
+  Source:    https://www.kadaster.nl/zakelijk/producten/adressen-en-gebouwen/bag-2.0-extract
+  Terms:     Open data. The BAG is freely reusable; no usage restrictions
+             ("Geen beperkingen"). Attribution to Kadaster is appreciated.
+
+
+Source 2 — CBS (Centraal Bureau voor de Statistiek / Statistics Netherlands)
+----------------------------------------------------------------------------
+Resident counts at postcode-area (PC4) and neighbourhood (buurt) level.
+
+  Provider:  Centraal Bureau voor de Statistiek (CBS)
+  Products:  - Kerncijfers per postcode (GeoPackage, PC4)
+             - Buurt-, wijk- en gemeente-indeling voor postcode-huisnummer
+             - Kerncijfers wijken en buurten (KWB)
+  Used for:  Deriving resident counts per settlement by aggregating CBS
+             postcode and neighbourhood figures along the BAG address map.
+  Sources:   https://www.cbs.nl/nl-nl/dossier/nederland-regionaal/geografische-data/gegevens-per-postcode
+             https://www.cbs.nl/nl-nl/reeksen/kerncijfers-wijken-en-buurten
+  Terms:     CBS statistical data may be reused provided the source is
+             cited: "Bron: CBS" / "Source: Statistics Netherlands (CBS)".
+
+
+About this derived dataset
+--------------------------
+The settlement-level figures here are NOT published by CBS or Kadaster.
+They are computed by the open-source BAG–CBS tool, which counts how many
+BAG addresses each settlement contributes to every postcode and CBS area
+and then selects the best-fitting source per settlement. Any errors in the
+settlement-level allocation are the tool's, not those of CBS or Kadaster.
+
+  Tool / method:  https://github.com/wikipedist/bag-cbs
+  Tool license:   The Unlicense (public domain) — see LICENSE in the repo.
+
+When citing or reusing these figures, please credit all three:
+  - Kadaster (BAG)
+  - Centraal Bureau voor de Statistiek (CBS)
+  - the BAG–CBS tool (https://github.com/wikipedist/bag-cbs)
+
+Generated: 2026-06-15
